@@ -1,7 +1,7 @@
 name: enum_picker
 description: "Enum picker widget for Flutter."
-version: 1.0.0
-homepage: https://github.com/AlexHCJP/enum_picker
+version: 1.0.1
+homepage: https://github.com/bangertstudio-kz/enum_picker
 
 environment:
   sdk: ^3.11.0
